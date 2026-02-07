@@ -1,0 +1,3 @@
+# Catálogo de Animes - Dependências
+# O projeto utiliza apenas a biblioteca padrão do Python.
+# Python 3.10+ recomendado (para type hints list[Anime])

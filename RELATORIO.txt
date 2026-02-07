@@ -1,0 +1,37 @@
+olaaaa
+entao, resumo da opera, esse trabalho foi feito pelo cursor IA, eu 
+adquiri a versão pro recentemente e fui testar algumas funcionalidades,
+no agente de planejamento, usei o prompt: 
+
+"Desenvolver um sistema de catálogo de animes utilizando a linguagem Python, com interface via terminal, cujo objetivo é permitir o gerenciamento básico de registros por meio de persistência em arquivos de texto.
+
+O sistema deverá trabalhar com a entidade Anime, composta pelos seguintes atributos obrigatórios:
+
+cod (código numérico gerado automaticamente pelo sistema)
+
+título
+
+estúdio
+
+ano de lançamento
+
+gênero
+
+O atributo cod deverá ser incremental, único e gerado automaticamente a cada novo cadastro, sendo controlado por meio de um arquivo de texto específico que armazena o último código utilizado. Mesmo após a exclusão de registros, a sequência de códigos deverá ser mantida sem reaproveitamento.
+
+Os dados dos animes deverão ser persistidos em arquivo de texto, permitindo que as informações sejam preservadas entre diferentes execuções do programa. O sistema deverá realizar leitura e escrita nesse arquivo sempre que necessário.
+
+Funcionalidades mínimas exigidas:
+
+Cadastro de animes com geração automática do código;
+
+Listagem de todos os animes cadastrados, exibindo todos os atributos;
+
+Exclusão de um anime a partir do código informado pelo usuário, com validação de existência do registro.
+
+A aplicação deverá ser modularizada, separando responsabilidades em diferentes arquivos, como controle de arquivos, regras de negócio e interface do usuário. A navegação pelo sistema deverá ser feita por meio de menus interativos no terminal, de forma simples e intuitiva.
+O projeto deve seguir boas práticas de organização de código, clareza na estrutura de pastas e utilização adequada de funções, atendendo aos requisitos da disciplina de Laboratório de Programação."
+
+após isso, corrigi algumas coisas aqui e ali e deu tudo certo, para testar cadastrei um anime
+
+ 1|JIVAGSON PYTHOSON CLASS|UFMT|2025|AVENTURA
